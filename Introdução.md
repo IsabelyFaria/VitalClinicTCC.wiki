@@ -35,9 +35,7 @@ O projeto visa aplicar a tecnologia em prol de uma gestão de saúde mais ágil,
 
 ---
 
-## Central de Navegação da Wiki
-
-> [!NOTE] 
+## Central de Navegação da Wiki (links)
 
 ---
 <sub>*Documentação oficial do Trabalho de Conclusão de Curso (TCC) — Vital Clinic.*</sub>
