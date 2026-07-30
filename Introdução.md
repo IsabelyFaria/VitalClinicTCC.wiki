@@ -26,7 +26,7 @@ O projeto visa aplicar a tecnologia em prol de uma gestão de saúde mais ágil,
 
 ## Equipe do Projetos
 
-| Foto / Membro | Atuação Principal | Responsabilidades no TCC |
+| Membro | Atuação Principal | Responsabilidades no TCC |
 | :--- | :--- | :--- |
 | **Ana Carolina de Souza Francisco** | Documentação | Redação, estruturação e revisão técnica de toda a documentação. |
 | **Ester Gabriela Rodrigues Lima** | Dev. Mobile | Modelagem de Banco de Dados, Front-end e Back-end da **aplicação Mobile**. |
