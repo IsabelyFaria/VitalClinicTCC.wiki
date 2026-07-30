@@ -5,7 +5,7 @@
 
 ---
 
-## Sobre o Projeto
+## Sobre o Projeto (resumo)
 
 O **Vital Clinic** é um sistema de agendamento e gestão de consultas médicas, tendo um **aplicativo mobile para os pacientes** e um **web site para as clínicas particulares e aos médicos** participantes do local.
 A ideia consiste em usar a tecnologia em prol de modernizar e agilizar o processo de agendamento de consultas, reduzir o índice de faltas através de lembretes e notificações e aumentar a autonomia, praticidade e comunicação tanto para os pacientes quanto para a administração e aos médicos para uma melhor organização da clínica.
@@ -32,10 +32,6 @@ O projeto visa aplicar a tecnologia em prol de uma gestão de saúde mais ágil,
 | **Ester Gabriela Rodrigues Lima** | Dev. Mobile | Modelagem de Banco de Dados, Front-end e Back-end da **aplicação Mobile**. |
 | **Isabela Kiss** | Documentação | Redação, estruturação e revisão técnica de toda a documentação. |
 | **Isabely da Silva Faria** | Dev. Web & Liderança | Gestão geral do projeto, Banco de Dados, Front-end e Back-end da **aplicação Web**. |
-
----
-
-## Central de Navegação da Wiki (links)
 
 ---
 <sub>*Documentação oficial do Trabalho de Conclusão de Curso (TCC) — Vital Clinic.*</sub>
