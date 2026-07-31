@@ -11,12 +11,10 @@ Abaixo estão apresentados os membros responsáveis pelo desenvolvimento do proj
 
 | Integrante | Função / Responsabilidade Principal |
 | :--- | :--- |
-| **[Nome do Integrante 1]** | Gerenciamento do Projeto & Documentação |
-| **[Nome do Integrante 2]** | Desenvolvimento Front-end (Mobile / Web) |
-| **[Nome do Integrante 3]** | Desenvolvimento Back-end (API / Regras de Negócio) |
-| **[Nome do Integrante 4]** | Banco de Dados & Testes de Software |
-
-*(Nota: Substitua os nomes e ajuste as funções conforme a divisão real do seu grupo).*
+| **[Ana Carolina de Souza Francisco]** | Documentação, revisão e design |
+| **[Ester Gabriela Rodrigues Lima]** | Desenvolvimento Front-end e Back-end e banco de dados (Mobile) |
+| **[Isabela Cristina dos Santos Kiss]** | Documentação, revisão e design |
+| **[Isabely da Silva Faria]** | Gerenciamento do projeto, desenvolvimento Front-end e Back-end e banco de dados (Web) |
 
 ---
 
