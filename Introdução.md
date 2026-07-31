@@ -11,10 +11,10 @@ Abaixo estão apresentados os membros responsáveis pelo desenvolvimento do proj
 
 | Integrante | Função / Responsabilidade Principal |
 | :--- | :--- |
-| **[Ana Carolina de Souza Francisco]** | Documentação, revisão e design |
-| **[Ester Gabriela Rodrigues Lima]** | Desenvolvimento Front-end e Back-end e banco de dados (Mobile) |
-| **[Isabela Cristina dos Santos Kiss]** | Documentação, revisão e design |
-| **[Isabely da Silva Faria]** | Gerenciamento do projeto, desenvolvimento Front-end e Back-end e banco de dados (Web) |
+| **Ana Carolina de Souza Francisco** | Documentação, revisão e design |
+| **Ester Gabriela Rodrigues Lima** | Desenvolvimento Front-end e Back-end e banco de dados (Mobile) |
+| **Isabela Cristina dos Santos Kiss** | Documentação, revisão e design |
+| **Isabely da Silva Faria** | Gerenciamento do projeto, desenvolvimento Front-end e Back-end e banco de dados (Web) |
 
 ---
 
