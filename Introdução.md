@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Integrantes da Equipe
+## Integrantes da Equipe
 
 Abaixo estão apresentados os membros responsáveis pelo desenvolvimento do projeto **Vital Clinic** e suas respectivas funções principais:
 
