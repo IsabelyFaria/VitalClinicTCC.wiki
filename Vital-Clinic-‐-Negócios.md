@@ -72,7 +72,8 @@ O sistema busca se destacar pela **simplicidade, acessibilidade e adaptação à
 * Carteirinha digital;
 * Acessibilidade;
 * Reagendamento rápido;
-* Suporte regionalizado.
+* Suporte regionalizado;
+* Sistema integrado de gestão financeira, permitindo ao administrador acompanhar as receitas diárias e mensais recebidas via Pix, cartão ou dinheiro, garantindo maior controle do fluxo de caixa.
 
 O objetivo é oferecer uma experiência **simples, organizada e intuitiva** para pacientes, médicos e secretárias.
 
