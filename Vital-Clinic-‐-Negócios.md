@@ -85,24 +85,22 @@ O objetivo é oferecer uma experiência **simples, organizada e intuitiva** para
 
 ## Análise de Mercado, Concorrência e Estudo Financeiro
 
-## Mercado
+### Mercado
 
 * **Mercado Inicial:** Mogi Guaçu, com possibilidade de expansão para Mogi Mirim e Itapira.
 * **Potencial Local:** Identificadas mais de 70 clínicas particulares em Mogi Guaçu, com estimativa de ultrapassar 90 estabelecimentos.
 * **Validação:** A cidade apresenta forte potencial para validar o modelo de negócio.
 
----
 
-## Concorrência
+### Concorrência
 
 * **Análise:** Foram analisados concorrentes regionais e plataformas nacionais.
 * **Diagnóstico:** 
   * Sistemas regionais tendem a ser genéricos.
   * Plataformas nacionais apresentam maior complexidade e menor adaptação às necessidades das clínicas locais.
 
----
 
-## Viabilidade Econômica
+### Viabilidade Econômica
 
 Demonstra a sustentabilidade financeira do projeto através da projeção de receitas, despesas operacionais e estimativa de retorno sobre o investimento (ROI) para o período de 1 ano.
 
@@ -114,7 +112,7 @@ Demonstra a sustentabilidade financeira do projeto através da projeção de rec
 | **Despesas Totais Anuais** | R$ 56.300,00 |
 | **Lucro Líquido Anual (primeiro ano)** | R$ 8.500,00 |
 
-> **Status:** Projeto viável!
+> **Status:** Projeto viável.
 
 ### Detalhamento das Despesas Anuais
 
