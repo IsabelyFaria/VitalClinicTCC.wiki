@@ -12,8 +12,8 @@ A proposta é modernizar o agendamento, reduzir processos manuais e melhorar a c
 
 **O sistema possui duas partes:**
 
-* **Aplicativo Mobile:** permite ao paciente realizar e acompanhar seus agendamentos.
-* **Sistema Web:** permite que clínicas e médicos gerenciem agendas, pacientes e consultas.
+* **Sistema Web:** Permite ao paciente realizar e acompanhar seus agendamentos (melhoria futura sobre o desenvolvimento de um APP próprio).
+* **Sistema Web:** Permite que clínicas e médicos gerenciem agendas, pacientes e consultas.
 
 ### Problema Encontrado
 
