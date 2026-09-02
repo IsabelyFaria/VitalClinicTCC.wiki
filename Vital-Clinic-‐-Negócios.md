@@ -85,32 +85,51 @@ O objetivo é oferecer uma experiência **simples, organizada e intuitiva** para
 
 ## Análise de Mercado, Concorrência e Estudo Financeiro
 
-### Mercado
+## Mercado
 
-O mercado inicial será **Mogi Guaçu**, com possibilidade de expansão para **Mogi Mirim e Itapira**.
+* **Mercado Inicial:** Mogi Guaçu, com possibilidade de expansão para Mogi Mirim e Itapira.
+* **Potencial Local:** Identificadas mais de 70 clínicas particulares em Mogi Guaçu, com estimativa de ultrapassar 90 estabelecimentos.
+* **Validação:** A cidade apresenta forte potencial para validar o modelo de negócio.
 
-Foram identificadas **mais de 70 clínicas particulares** em Mogi Guaçu, com estimativa de que o número possa ultrapassar 90 estabelecimentos.
+---
 
-A cidade apresenta potencial para validar o modelo de negócio.
+## Concorrência
 
-### Concorrência
+* **Análise:** Foram analisados concorrentes regionais e plataformas nacionais.
+* **Diagnóstico:** 
+  * Sistemas regionais tendem a ser genéricos.
+  * Plataformas nacionais apresentam maior complexidade e menor adaptação às necessidades das clínicas locais.
 
-Foram analisados concorrentes regionais e plataformas nacionais.
+---
 
-O estudo mostrou que muitos sistemas regionais são **genéricos**, enquanto plataformas nacionais podem apresentar maior complexidade e menor adaptação às necessidades das clínicas locais.
+## Viabilidade Econômica
 
-### Viabilidade Econômica
+Demonstra a sustentabilidade financeira do projeto através da projeção de receitas, despesas operacionais e estimativa de retorno sobre o investimento (ROI) para o período de 1 ano.
 
-O modelo utiliza uma mensalidade de **R$ 3.000,00 por clínica**.
+### Resumo Executivo (12 Meses)
 
-**Cenário inicial — 12 clientes:**
+| Métrica Financeira | Valor Estimado (R$) |
+| :--- | :--- |
+| **Receita Bruta Anual** | R$ 64.800,00 |
+| **Despesas Totais Anuais** | R$ 56.300,00 |
+| **Lucro Líquido Anual (primeiro ano)** | R$ 8.500,00 |
 
-* **Despesas:** R$ 403.952,09
-* **Receita:** R$ 432.000,00
-* **Lucro estimado:** R$ 28.047,91
+> **Status:** Projeto viável!
 
-A projeção indica **viabilidade econômica no primeiro ano**.
+### Detalhamento das Despesas Anuais
 
+* **Despesas Salariais (R$ 20.500,00):** Remuneração da equipe técnica (desenvolvimento/design) e administrativa.
+* **Marketing e Divulgação (R$ 6.000,00):** Campanhas de prospecção de clínicas/hospitais e posicionamento de marca.
+* **Equipamentos Iniciais (R$ 15.000,00):** Aquisição de hardware e infraestrutura física inicial.
+* **Despesas Operacionais Fixas (R$ 8.700,00):** Custos com aluguel, energia elétrica, água, internet e contabilidade.
+* **Serviços de Tecnologia (R$ 6.100,00):** Registros de domínio, servidores de hospedagem e licenças.
+
+### Projeção de Receitas vs. Retorno
+
+* **Base de Clientes Projetada:** 12 clientes (Clínicas / Hospitais)
+* **Mensalidade por Cliente:** R$ 450,00 / mês
+* **Receita Mensal Recorrente (MRR):** R$ 5.400,00 / mês
+* **Receita Anual Acumulada:** R$ 64.800,00 (bruto)
 ---
 
 ## Expansão Geográfica, Conformidade Legal e Conclusão
