@@ -35,9 +35,11 @@ Esses problemas geram **sobrecarga para as clínicas, perda de produtividade e f
 
 ### Solução Proposta
 
-O **Vital Clinic** centraliza o agendamento e a gestão das consultas em um único sistema.
+Para solucionar esses problemas, desenvolvemos duas ferramentas complementares: o Site do Paciente e o Painel Web Corporativo.
 
 **Para o paciente:**
+
+O Site do Paciente foi estruturado com base em conceitos de UI/UX, garantindo uma navegação simples e acessível, inclusive para o público idoso ou com menor letramento digital.
 
 * Agendamento online;
 * Escolha de médico, data e horário;
@@ -46,6 +48,8 @@ O **Vital Clinic** centraliza o agendamento e a gestão das consultas em um úni
 * Histórico de consultas e informações médicas.
 
 **Para a clínica:**
+
+O Painel Web Corporativo concentra a administração da clínica, permitindo que médicos e secretárias gerenciem consultas, pacientes e informações de forma organizada.
 
 * Gerenciamento de agendas;
 * Cadastro de pacientes;
