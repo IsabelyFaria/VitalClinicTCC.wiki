@@ -45,12 +45,18 @@ O **Vital Clinic** centraliza o agendamento e a gestão das consultas em um úni
 * Notificações automáticas;
 * Histórico de consultas e informações médicas.
 
-**Para a clínica:**
+**Para a clínica e secretárias:**
 
-* Gerenciamento de agendas;
-* Cadastro de pacientes;
+* Gerenciamento das agendas dos médicos;
+* Cadastro e gerenciamento de pacientes;
 * Acompanhamento das consultas;
-* Prontuário e informações digitais.
+* Confirmação e reagendamento de horários;
+* Controle da lista de espera;
+* Avisos sobre atrasos e alterações na agenda;
+* Administração das informações da clínica;
+* Controle financeiro integrado, com acompanhamento de receitas e pagamentos.
+
+O paciente que não possui acesso ao site ou aplicativo em casa também poderá comparecer à clínica e realizar o agendamento diretamente com a secretária pelo sistema.
 
 ### Diferenciais
 
