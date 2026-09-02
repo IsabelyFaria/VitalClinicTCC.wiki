@@ -130,39 +130,30 @@ Demonstra a sustentabilidade financeira do projeto através da projeção de rec
 * **Receita Anual Acumulada:** R$ 64.800,00 (bruto)
 ---
 
-## Expansão Geográfica, Conformidade Legal e Conclusão
-
 ### Expansão
 
-Após a validação em **Mogi Guaçu**, o projeto prevê expansão para **Mogi Mirim e Itapira**.
+Após a validação inicial do Vital Clinic em **Mogi Guaçu**, o projeto apresenta possibilidade de expansão para outras cidades da região, principalmente **Mogi Mirim e Itapira**.
 
-A proximidade entre as cidades e a existência de um mercado semelhante favorecem a expansão regional.
+Essa expansão é favorecida pela proximidade entre os municípios e pela existência de clínicas particulares com necessidades semelhantes de organização e gerenciamento de consultas.
+
+A ideia é começar atendendo um mercado mais próximo, validar o funcionamento e a aceitação do sistema e, posteriormente, ampliar a quantidade de clínicas atendidas. Dessa forma, o crescimento pode acontecer de maneira gradual, reduzindo riscos e permitindo melhorias no sistema de acordo com as necessidades dos clientes.
 
 ### Segurança e Aspectos Legais
 
-Por trabalhar com informações de saúde, o Vital Clinic considera:
+Por trabalhar com **dados pessoais e informações relacionadas à saúde**, a segurança é um ponto importante para o funcionamento do Vital Clinic.
 
-**Principais referências:**
+O projeto considera como principais referências a **LGPD, Lei nº 13.709/2018**, a **Lei nº 13.787/2018**, relacionada aos prontuários eletrônicos, além de **Resoluções do CFM**, normas **ISO/IEC 27001 e 27002** e as recomendações da **OWASP Top 10**.
 
-* **LGPD — Lei nº 13.709/2018;**
-* **Lei nº 13.787/2018** — prontuários eletrônicos;
-* **Resoluções do CFM;**
-* **ISO/IEC 27001 e 27002** — gestão e segurança da informação;
-* **OWASP Top 10** — proteção contra vulnerabilidades web.
+Entre as medidas previstas estão o **controle de acesso aos dados, criptografia, backups automatizados e mecanismos de proteção contra perda, vazamento ou alterações indevidas das informações**.
 
-**Medidas de segurança:**
-
-* Controle de acesso;
-* Criptografia;
-* Backups automatizados;
-* Proteção contra perda, vazamento e alterações indevidas.
-
-O projeto também estabelece responsabilidades entre a clínica e o sistema quanto à proteção dos dados.
+Além da parte tecnológica, também é importante definir as responsabilidades da clínica e do sistema em relação ao tratamento e à proteção dos dados dos pacientes.
 
 ### Conclusão
 
-O **Vital Clinic** busca solucionar problemas reais de agendamento e gestão de clínicas particulares.
+Com base nos estudos realizados, o **Vital Clinic apresenta uma proposta voltada para uma necessidade real das clínicas médicas particulares**, buscando melhorar tanto a organização interna quanto a experiência dos pacientes.
 
-O estudo indica **viabilidade técnica, mercadológica e financeira**, começando por Mogi Guaçu e podendo expandir regionalmente.
+Do ponto de vista de negócios, o projeto possui potencial de crescimento por atender um público específico e permitir uma expansão regional. A estratégia inicial é atuar em **Mogi Guaçu**, buscando validar o modelo e, posteriormente, alcançar cidades próximas como **Mogi Mirim e Itapira**.
 
-O projeto une **tecnologia, organização e praticidade**, beneficiando pacientes, médicos e clínicas.
+Os estudos realizados indicam **viabilidade técnica, mercadológica e financeira**, mostrando que o sistema possui potencial para se tornar uma solução comercial.
+
+Dessa forma, o Vital Clinic une **tecnologia, organização, segurança e praticidade**, criando benefícios para as clínicas, médicos e pacientes.
