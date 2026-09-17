@@ -157,3 +157,61 @@ Do ponto de vista de negócios, o projeto possui potencial de crescimento por at
 Os estudos realizados indicam **viabilidade técnica, mercadológica e financeira**, mostrando que o sistema possui potencial para se tornar uma solução comercial.
 
 Dessa forma, o Vital Clinic une **tecnologia, organização, segurança e praticidade**, criando benefícios para as clínicas, médicos e pacientes.
+
+
+TABELAS
+### Tabela 1 - Economia
+
+| Categoria | Valor Anual (R$) |
+|---|---:|
+| Despesas Salariais | R$ 20.500,00 |
+| Marketing e Divulgação | R$ 6.000,00 |
+| Equipamentos Iniciais | R$ 15.000,00 |
+| Despesas Operacionais Fixas | R$ 8.700,00 |
+| Serviços de Tecnologia | R$ 6.100,00 |
+| **Total de Despesas** | **R$ 56.300,00** |
+
+**FONTE:** Autoria Própria (2026)
+
+---
+
+### Tabela 2 - Despesas
+
+| Despesa | Valor (R$) | Participação |
+|---|---:|---:|
+| Despesas Salariais | R$ 20.500,00 | 36,41% |
+| Equipamentos Iniciais | R$ 15.000,00 | 26,64% |
+| Despesas Operacionais Fixas | R$ 8.700,00 | 15,45% |
+| Serviços de Tecnologia | R$ 6.100,00 | 10,84% |
+| Marketing e Divulgação | R$ 6.000,00 | 10,66% |
+| **Total** | **R$ 56.300,00** | **100,00%** |
+
+**FONTE:** Autoria Própria (2026)
+
+---
+
+### Tabela 3 - Receitas
+
+| Indicador | Valor |
+|---|---:|
+| Clientes Projetados | 12 |
+| Mensalidade por Cliente | R$ 450,00 |
+| Receita Mensal Recorrente (MRR) | R$ 5.400,00 |
+| Período de Projeção | 12 meses |
+| **Receita Anual Projetada** | **R$ 64.800,00** |
+
+**FONTE:** Autoria Própria (2026)
+
+---
+
+### Tabela 4 - Receitas x Despesas
+
+| Indicador | Valor (R$) |
+|---|---:|
+| Receita Anual Projetada | R$ 64.800,00 |
+| Despesas Totais Anuais | R$ 56.300,00 |
+| **Resultado Financeiro Projetado** | **R$ 8.500,00** |
+| Margem sobre a Receita | **13,12%** |
+
+**FONTE:** Autoria Própria (2026)
+
