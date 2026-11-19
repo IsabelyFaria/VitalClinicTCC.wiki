@@ -218,9 +218,9 @@ TABELAS
 
 ---
 
-### Projeção Financeira Atualizada (Sistema Completo - R$ 3.000,00)
+### Projeção Financeira (Sistema Completo - R$ 3.000,00)
 
-Para refletir a adoção do sistema completo com o plano de mensalidade de **R$ 3.000,00 por clínica**, a estrutura de receitas e o resultado financeiro projetado para o primeiro ano de operação (considerando uma base estimada de 35 clínicas ativas na região) foram reestruturados conforme as tabelas abaixo.
+Para refletir a adoção do sistema completo com o plano de mensalidade de **R$ 3.000,00 por clínica**, a estrutura de receitas e o resultado financeiro projetado para o primeiro ano de operação (considerando uma base estimada de 35 clínicas ativas na região) foram estruturados conforme as tabelas abaixo.
 
 #### Tabela 1 - Custos Totais de Implantação e Operacionais (Mogi Guaçu)
 
