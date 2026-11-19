@@ -215,3 +215,35 @@ TABELAS
 
 **FONTE:** Autoria Própria (2026)
 
+
+---
+
+### Projeção Financeira Atualizada (Sistema Completo - R$ 3.000,00)
+
+Para refletir a adoção do sistema completo com o plano de mensalidade de **R$ 3.000,00 por clínica**, a estrutura de receitas e o resultado financeiro projetado para o primeiro ano de operação (considerando uma base estimada de 35 clínicas ativas na região) foram reestruturados conforme as tabelas abaixo.
+
+#### Tabela 1 - Custos Totais de Implantação e Operacionais (Mogi Guaçu)
+
+| Categoria | Valor Total (R$) |
+|---|---:|
+| **Implantação** | R$ 44.030,00 |
+| **Operacional (1 ano)** | R$ 429.435,00 |
+| **Total de Custos** | **R$ 473.465,00** |
+
+#### Tabela 2 - Projeção de Receitas (Plano Completo)
+
+| Indicador | Valor |
+|---|---:|
+| **Número de Clínicas Projetadas** | 35 |
+| **Mensalidade por Cliente** | R$ 3.000,00 |
+| **Receita Anual Projetada** | **R$ 1.260.000,00** |
+
+#### Tabela 3 - Resultado Financeiro Projetado (Lucro Líquido Anual)
+
+| Indicador | Valor (R$) |
+|---|---:|
+| **Receita Anual Projetada** | R$ 1.260.000,00 |
+| **Custos Totais Anuais** | R$ 473.465,00 |
+| **Lucro Líquido Projetado (1 Ano)** | **R$ 786.535,00** |
+
+> **Status:** Projeto altamente viável com expansão e consolidação do modelo de negócio completo.
